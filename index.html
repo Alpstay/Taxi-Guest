@@ -263,7 +263,7 @@
         <div class="submit-row">
           <label for="condOk" id="condBox" style="display:flex;align-items:flex-start;gap:11px;max-width:620px;margin:0 auto 20px;padding:15px 18px;border:1px solid var(--gold);border-radius:3px;background:var(--gold-wash);cursor:pointer;text-align:left">
             <input type="checkbox" id="condOk" style="margin-top:2px">
-            <span style="font-size:14px;line-height:1.55;color:var(--ink)" data-i18n="cond_check">Accetto le condizioni: modifiche e cancellazione gratuite fino a 6 giorni prima del servizio; dal 5º giorno in poi è dovuto il 50% dell'importo totale.</span>
+            <span style="font-size:14px;line-height:1.55;color:var(--ink)" data-i18n="cond_check">Accetto le condizioni: modifiche e cancellazione gratuite fino a 15 giorni prima del servizio; da 14 a 5 giorni prima è dovuto il 50% dell'importo totale; a meno di 5 giorni dal servizio è dovuto il 100%.</span>
           </label>
           <p class="hint" style="margin:-10px auto 18px;max-width:620px"><span data-i18n="priv_note">La richiesta viene inviata al vettore e, in copia, ad Alpstay. I dati servono solo a gestire la prenotazione.</span> <a id="privLink" href="#" target="_blank" rel="noopener" style="color:var(--gold)" data-i18n="priv_link">Informativa privacy</a></p>
           <button type="submit" class="submit" id="submitBtn" data-i18n="btn_submit">Invia richiesta</button>
@@ -339,7 +339,7 @@ const I18N={
   opt_rif_par:"Orario di PARTENZA — dal luogo di partenza", opt_rif_arr:"Orario di ARRIVO — a destinazione",
   hint_rif:"Indica se l'orario è quello in cui si parte dal luogo di ritiro oppure quello in cui si deve arrivare a destinazione.",
   err_req:"Campo obbligatorio", err_email:"Email non valida", err_sel:"Seleziona un'opzione", err_struct:"Seleziona una struttura", err_num:"Inserisci un valore",
-  priv_link:"Informativa privacy", priv_note:"La richiesta viene inviata al vettore e, in copia, ad Alpstay. I dati servono solo a gestire la prenotazione.", leg_vettore:"Servizio di trasporto prestato da", leg_gestore:"Piattaforma di prenotazione gestita da", cond_check:"Accetto le condizioni: modifiche e cancellazione gratuite fino a 6 giorni prima del servizio; dal 5º giorno in poi è dovuto il 50% dell\'importo totale.", cond_wait:"Accetta le condizioni di cancellazione per inviare la richiesta", rit_check:"Prenoto anche il transfer di ritorno", sec_ritorno:"Viaggio di ritorno", rit_hint:"Il ritorno viene gestito come servizio a sé: riceverai un prezzo e una conferma separati.", btn_submit:"Invia richiesta",
+  priv_link:"Informativa privacy", priv_note:"La richiesta viene inviata al vettore e, in copia, ad Alpstay. I dati servono solo a gestire la prenotazione.", leg_vettore:"Servizio di trasporto prestato da", leg_gestore:"Piattaforma di prenotazione gestita da", cond_check:"Accetto le condizioni: modifiche e cancellazione gratuite fino a 15 giorni prima del servizio; da 14 a 5 giorni prima è dovuto il 50% dell\'importo totale; a meno di 5 giorni dal servizio è dovuto il 100%.", cond_wait:"Accetta le condizioni di cancellazione per inviare la richiesta", rit_check:"Prenoto anche il transfer di ritorno", sec_ritorno:"Viaggio di ritorno", rit_hint:"Il ritorno viene gestito come servizio a sé: riceverai un prezzo e una conferma separati.", btn_submit:"Invia richiesta",
   foot_label:"Fornitore ufficiale del servizio", foot_note:"Servizio transfer riservato agli ospiti delle strutture Alpstay",
   js_sending:"Invio in corso…", js_succ_code:"Codice richiesta · ",
   js_succ_real:"La richiesta è stata inviata a Limousine Service Dolomiti, con copia ad Alpstay. Verrà confermata a breve.",
@@ -367,7 +367,7 @@ const I18N={
   opt_rif_par:"ABFAHRTSzeit — vom Abholort", opt_rif_arr:"ANKUNFTSzeit — am Zielort",
   hint_rif:"Geben Sie an, ob die Uhrzeit die Abfahrt vom Abholort oder die gewünschte Ankunft am Zielort ist.",
   err_req:"Pflichtfeld", err_email:"Ungültige E-Mail", err_sel:"Bitte auswählen", err_struct:"Unterkunft auswählen", err_num:"Wert eingeben",
-  priv_link:"Datenschutzerklärung", priv_note:"Die Anfrage geht an das Transportunternehmen und in Kopie an Alpstay. Die Daten dienen ausschließlich der Abwicklung der Buchung.", leg_vettore:"Transportdienst erbracht von", leg_gestore:"Buchungsplattform betrieben von", cond_check:"Ich akzeptiere die Bedingungen: Änderungen und Stornierung kostenlos bis 6 Tage vor dem Service; ab dem 5. Tag sind 50% des Gesamtbetrags fällig.", cond_wait:"Bitte akzeptieren Sie die Stornobedingungen", rit_check:"Auch den Rücktransfer buchen", sec_ritorno:"Rückfahrt", rit_hint:"Die Rückfahrt gilt als eigener Service: Sie erhalten dafür einen eigenen Preis und eine eigene Bestätigung.", btn_submit:"Anfrage senden",
+  priv_link:"Datenschutzerklärung", priv_note:"Die Anfrage geht an das Transportunternehmen und in Kopie an Alpstay. Die Daten dienen ausschließlich der Abwicklung der Buchung.", leg_vettore:"Transportdienst erbracht von", leg_gestore:"Buchungsplattform betrieben von", cond_check:"Ich akzeptiere die Bedingungen: Änderungen und Stornierung kostenlos bis 15 Tage vor dem Service; von 14 bis 5 Tage vorher sind 50% des Gesamtbetrags fällig; bei weniger als 5 Tagen vor dem Service sind 100% fällig.", cond_wait:"Bitte akzeptieren Sie die Stornobedingungen", rit_check:"Auch den Rücktransfer buchen", sec_ritorno:"Rückfahrt", rit_hint:"Die Rückfahrt gilt als eigener Service: Sie erhalten dafür einen eigenen Preis und eine eigene Bestätigung.", btn_submit:"Anfrage senden",
   foot_label:"Offizieller Anbieter des Services", foot_note:"Transferservice für Gäste der Alpstay-Unterkünfte",
   js_sending:"Wird gesendet…", js_succ_code:"Anfragecode · ",
   js_succ_real:"Ihre Anfrage wurde an Limousine Service Dolomiti gesendet, in Kopie an Alpstay. Sie wird in Kürze bestätigt.",
@@ -395,7 +395,7 @@ const I18N={
   opt_rif_par:"DEPARTURE time — from the pick-up location", opt_rif_arr:"ARRIVAL time — at the destination",
   hint_rif:"Indicate whether the time is when you leave the pick-up location or when you need to arrive at the destination.",
   err_req:"Required field", err_email:"Invalid email", err_sel:"Select an option", err_struct:"Select a property", err_num:"Enter a value",
-  priv_link:"Privacy policy", priv_note:"The request is sent to the carrier and copied to Alpstay. Your data is used only to handle the booking.", leg_vettore:"Transport service provided by", leg_gestore:"Booking platform operated by", cond_check:"I accept the terms: changes and cancellation are free up to 6 days before the service; from the 5th day onwards 50% of the total amount is due.", cond_wait:"Accept the cancellation terms to send the request", rit_check:"Also book the return transfer", sec_ritorno:"Return journey", rit_hint:"The return is handled as a separate service: you will receive its own price and confirmation.", btn_submit:"Send request",
+  priv_link:"Privacy policy", priv_note:"The request is sent to the carrier and copied to Alpstay. Your data is used only to handle the booking.", leg_vettore:"Transport service provided by", leg_gestore:"Booking platform operated by", cond_check:"I accept the terms: changes and cancellation are free up to 15 days before the service; from 14 to 5 days before, 50% of the total amount is due; less than 5 days before the service, 100% is due.", cond_wait:"Accept the cancellation terms to send the request", rit_check:"Also book the return transfer", sec_ritorno:"Return journey", rit_hint:"The return is handled as a separate service: you will receive its own price and confirmation.", btn_submit:"Send request",
   foot_label:"Official service provider", foot_note:"Transfer service reserved for guests of Alpstay properties",
   js_sending:"Sending…", js_succ_code:"Request code · ",
   js_succ_real:"Your request has been sent to Limousine Service Dolomiti, with a copy to Alpstay. It will be confirmed shortly.",
@@ -423,7 +423,7 @@ const I18N={
   opt_rif_par:"出发时间 — 从上车地点", opt_rif_arr:"到达时间 — 在目的地",
   hint_rif:"请说明该时间是从上车地点出发的时间，还是需要到达目的地的时间。",
   err_req:"必填项", err_email:"邮箱无效", err_sel:"请选择一项", err_struct:"请选择住宿", err_num:"请输入数值",
-  priv_link:"隐私政策", priv_note:"请求将发送给承运方并抄送 Alpstay。您的数据仅用于处理预订。", leg_vettore:"运输服务提供方", leg_gestore:"预订平台运营方", cond_check:"我接受条款：服务前 6 天及以上可免费修改或取消；自第 5 天起需支付总金额的 50%。", cond_wait:"请接受取消条款后提交申请", rit_check:"同时预订返程接送", sec_ritorno:"返程", rit_hint:"返程作为单独服务处理：您将收到单独的报价与确认。", btn_submit:"提交申请",
+  priv_link:"隐私政策", priv_note:"请求将发送给承运方并抄送 Alpstay。您的数据仅用于处理预订。", leg_vettore:"运输服务提供方", leg_gestore:"预订平台运营方", cond_check:"我接受条款：服务前 15 天及以上可免费修改或取消；服务前 14 天至 5 天需支付总金额的 50%；服务前不足 5 天需支付总金额的 100%。", cond_wait:"请接受取消条款后提交申请", rit_check:"同时预订返程接送", sec_ritorno:"返程", rit_hint:"返程作为单独服务处理：您将收到单独的报价与确认。", btn_submit:"提交申请",
   foot_label:"官方服务提供商", foot_note:"本接送服务仅限 Alpstay 住宿的客人",
   js_sending:"提交中…", js_succ_code:"申请编号 · ",
   js_succ_real:"您的申请已发送至 Limousine Service Dolomiti，并抄送 Alpstay，稍后将予以确认。",
@@ -451,7 +451,7 @@ const I18N={
   opt_rif_par:"출발 시간 — 출발 장소에서", opt_rif_arr:"도착 시간 — 목적지에서",
   hint_rif:"입력한 시간이 픽업 장소에서 떠나는 시간인지, 목적지에 도착해야 하는 시간인지 표시해 주세요.",
   err_req:"필수 입력", err_email:"잘못된 이메일", err_sel:"항목을 선택하세요", err_struct:"숙소를 선택하세요", err_num:"값을 입력하세요",
-  priv_link:"개인정보 처리방침", priv_note:"요청은 운송사로 전송되고 Alpstay에 참조됩니다. 입력하신 정보는 예약 처리에만 사용됩니다.", leg_vettore:"운송 서비스 제공", leg_gestore:"예약 플랫폼 운영", cond_check:"조건에 동의합니다: 서비스 6일 전까지 변경 및 취소 무료, 5일 전부터는 총액의 50%가 부과됩니다.", cond_wait:"요청을 보내려면 취소 조건에 동의해 주세요", rit_check:"귀가 트랜스퍼도 예약", sec_ritorno:"귀가 여정", rit_hint:"귀가 편은 별도 서비스로 처리되며 요금과 확정도 따로 안내됩니다.", btn_submit:"요청 보내기",
+  priv_link:"개인정보 처리방침", priv_note:"요청은 운송사로 전송되고 Alpstay에 참조됩니다. 입력하신 정보는 예약 처리에만 사용됩니다.", leg_vettore:"운송 서비스 제공", leg_gestore:"예약 플랫폼 운영", cond_check:"조건에 동의합니다: 서비스 15일 전까지 변경 및 취소 무료, 14일 전부터 5일 전까지는 총액의 50%, 5일 미만 남은 경우에는 총액의 100%가 부과됩니다.", cond_wait:"요청을 보내려면 취소 조건에 동의해 주세요", rit_check:"귀가 트랜스퍼도 예약", sec_ritorno:"귀가 여정", rit_hint:"귀가 편은 별도 서비스로 처리되며 요금과 확정도 따로 안내됩니다.", btn_submit:"요청 보내기",
   foot_label:"공식 서비스 제공업체", foot_note:"Alpstay 숙소 고객 전용 트랜스퍼 서비스",
   js_sending:"전송 중…", js_succ_code:"요청 코드 · ",
   js_succ_real:"요청이 Limousine Service Dolomiti로 전송되었으며 Alpstay에 사본이 전달되었습니다. 곧 확정됩니다.",
